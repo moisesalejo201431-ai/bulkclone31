@@ -1,0 +1,2 @@
+[tool.vercel]
+entrypoint = "api.clone_step:app"
